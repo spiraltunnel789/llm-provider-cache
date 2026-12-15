@@ -1,0 +1,1 @@
+{"endpoint": "https://api.openai.com/v1", "version": 1, "models": ["gpt-4o", "gpt-4o-mini"], "rate_limit": 500, "timeout": 30}
